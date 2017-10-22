@@ -1,7 +1,7 @@
 # Welcome to the seleniumwebdriver wiki!
 
 ## Installasi
-- Install Selenium
+- [Install Selenium](Install-Selenium)
 - Install Chromedriver
 - Install PhantomJS
 - Install Virtualenv
